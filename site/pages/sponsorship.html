@@ -32,23 +32,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
     rel="stylesheet">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-            display: ['Inter', '-apple-system', 'sans-serif'],
-            outfit: ['Outfit', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="/styles/tailwind.css" />
   <link rel="stylesheet" href="/styles/site.css" />
   <noscript>
     <style>
@@ -62,18 +49,18 @@
 </head>
 
 <body
-  class="relative min-h-screen bg-[#fcfcfc] text-black font-sans overflow-x-hidden selection:bg-black selection:text-white pb-6 no-scrollbar">
+  class="relative min-h-screen bg-[#fcfcfc] text-black font-sans selection:bg-black selection:text-white pb-6 no-scrollbar">
   <!-- Global Dotted Background Grid -->
   <div
-    class="absolute inset-0 bg-[radial-gradient(#e5e5e5_1.5px,transparent_1.5px)] [background-size:24px_24px] pointer-events-none -z-10">
+    class="absolute inset-0 bg-[radial-gradient(#e5e5e5_1.5px,transparent_1.5px)] [background-size:24px_24px] pointer-events-none -z-10 dot-grid-bg">
   </div>
   <!-- Scroll Progress Bar -->
-  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-black z-50 transition-all duration-100" style="width: 0%">
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-black z-50">
   </div>
 
   <!-- Header / Navbar -->
   <header
-    class="flex flex-wrap gap-3 justify-center sm:justify-between items-center px-4 sm:px-8 py-3 md:py-4 border-b border-black text-xs md:text-sm font-semibold uppercase tracking-widest fixed top-0 left-0 w-full bg-[#fcfcfc]/90 backdrop-blur-md z-50">
+    class="flex flex-wrap gap-3 justify-center sm:justify-between items-center px-4 sm:px-8 py-3 md:py-4 border-b border-black text-xs md:text-sm font-semibold uppercase tracking-widest fixed top-0 left-0 w-full site-header z-50">
     <div class="flex items-center gap-4 lg:gap-8">
       <div class="flex items-center gap-2">
         <div class="w-2.5 h-2.5 bg-black rounded-full animate-pulse shadow-[0_0_8px_rgba(0,0,0,0.6)]"></div>
@@ -94,7 +81,7 @@
 
   <main class="px-8 pt-20 md:pt-28 max-w-5xl mx-auto relative flex flex-col items-center text-center">
     <!-- Hero / Title -->
-    <section class="w-full min-h-[60vh] flex flex-col items-center justify-center text-center py-16 md:py-24 float-up-hero">
+    <section class="w-full min-h-[60svh] flex flex-col items-center justify-center text-center py-16 md:py-24 float-up-hero">
       <h1 class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tighter text-black mb-6 font-display">
         Partner With Us
       </h1>
@@ -194,7 +181,6 @@
     </footer>
   </main>
 
-  <script src="https://unpkg.com/lenis@1.1.2/dist/lenis.min.js"></script>
   <script src="/scripts/site.js" defer></script>
 </body>
 

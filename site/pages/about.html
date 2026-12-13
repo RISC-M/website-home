@@ -33,23 +33,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
     rel="stylesheet">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-            display: ['Inter', '-apple-system', 'sans-serif'],
-            outfit: ['Outfit', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="/styles/tailwind.css" />
   <link rel="stylesheet" href="/styles/site.css" />
   <noscript>
     <style>
@@ -63,18 +50,18 @@
 </head>
 
 <body
-  class="relative min-h-screen bg-[#fcfcfc] text-black font-sans overflow-x-hidden selection:bg-black selection:text-white pb-6 no-scrollbar">
+  class="relative min-h-screen bg-[#fcfcfc] text-black font-sans selection:bg-black selection:text-white pb-6 no-scrollbar">
   <!-- Global Dotted Background Grid -->
   <div
-    class="absolute inset-0 bg-[radial-gradient(#e5e5e5_1.5px,transparent_1.5px)] [background-size:24px_24px] pointer-events-none -z-10">
+    class="absolute inset-0 bg-[radial-gradient(#e5e5e5_1.5px,transparent_1.5px)] [background-size:24px_24px] pointer-events-none -z-10 dot-grid-bg">
   </div>
   <!-- Scroll Progress Bar -->
-  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-black z-50 transition-all duration-100" style="width: 0%">
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-black z-50">
   </div>
 
   <!-- Header / Navbar -->
   <header
-    class="flex flex-wrap gap-3 justify-center sm:justify-between items-center px-4 sm:px-8 py-3 md:py-4 border-b border-black text-xs md:text-sm font-semibold uppercase tracking-widest fixed top-0 left-0 w-full bg-[#fcfcfc]/90 backdrop-blur-md z-50">
+    class="flex flex-wrap gap-3 justify-center sm:justify-between items-center px-4 sm:px-8 py-3 md:py-4 border-b border-black text-xs md:text-sm font-semibold uppercase tracking-widest fixed top-0 left-0 w-full site-header z-50">
     <div class="flex items-center gap-4 lg:gap-8">
       <div class="flex items-center gap-2">
         <div class="w-2.5 h-2.5 bg-black rounded-full animate-pulse shadow-[0_0_8px_rgba(0,0,0,0.6)]"></div>
@@ -95,7 +82,7 @@
 
   <main class="px-8 pt-20 md:pt-28 max-w-[1400px] mx-auto relative flex flex-col items-center">
     <!-- 1. OUR VISION (First) -->
-    <section class="w-full min-h-[50vh] flex flex-col items-center justify-center text-center px-4 py-16 md:py-24 float-up-hero">
+    <section class="w-full min-h-[50svh] flex flex-col items-center justify-center text-center px-4 py-16 md:py-24 float-up-hero">
       <div class="max-w-3xl mx-auto">
         <h1 class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tighter text-black mb-8 font-display">
           Our Vision
@@ -126,7 +113,7 @@
         <!-- Shashwat Jaguri -->
         <div class="flex flex-col items-center text-center w-[calc(50%-12px)] md:w-[calc(25%-24px)] max-w-[200px]">
           <div class="w-full aspect-square mb-4 rounded-[4px] overflow-hidden bg-neutral-100">
-            <img src="/images/board/shashwat.jpeg" alt="Shashwat Jaguri" class="w-full h-full object-cover rounded-[4px]" loading="lazy" />
+            <img src="/images/board/shashwat.jpeg" alt="Shashwat Jaguri" width="400" height="400" class="w-full h-full object-cover rounded-[4px]" loading="lazy" decoding="async" />
           </div>
           <h3 class="text-lg sm:text-xl font-bold uppercase tracking-tight text-black font-display">
             Shashwat Jaguri
@@ -139,7 +126,7 @@
         <!-- David Huang -->
         <div class="flex flex-col items-center text-center w-[calc(50%-12px)] md:w-[calc(25%-24px)] max-w-[200px]">
           <div class="w-full aspect-square mb-4 rounded-[4px] overflow-hidden bg-neutral-100">
-            <img src="/images/board/david.jpeg" alt="David Huang" class="w-full h-full object-cover rounded-[4px]" loading="lazy" />
+            <img src="/images/board/david.jpeg" alt="David Huang" width="400" height="400" class="w-full h-full object-cover rounded-[4px]" loading="lazy" decoding="async" />
           </div>
           <h3 class="text-lg sm:text-xl font-bold uppercase tracking-tight text-black font-display">
             David Huang
@@ -152,7 +139,7 @@
         <!-- Shreyas Narayanan -->
         <div class="flex flex-col items-center text-center w-[calc(50%-12px)] md:w-[calc(25%-24px)] max-w-[200px]">
           <div class="w-full aspect-square mb-4 rounded-[4px] overflow-hidden bg-neutral-100">
-            <img src="/images/board/shreyas.png" alt="Shreyas Narayanan" class="w-full h-full object-cover rounded-[4px]" loading="lazy" />
+            <img src="/images/board/shreyas.webp" alt="Shreyas Narayanan" width="480" height="642" class="w-full h-full object-cover rounded-[4px]" loading="lazy" decoding="async" />
           </div>
           <h3 class="text-lg sm:text-xl font-bold uppercase tracking-tight text-black font-display">
             Shreyas Narayanan
@@ -165,7 +152,7 @@
         <!-- Aaron Xiong -->
         <div class="flex flex-col items-center text-center w-[calc(50%-12px)] md:w-[calc(25%-24px)] max-w-[200px]">
           <div class="w-full aspect-square mb-4 rounded-[4px] overflow-hidden bg-neutral-100">
-            <img src="/images/board/aaron.jpeg" alt="Aaron Xiong" class="w-full h-full object-cover rounded-[4px]" loading="lazy" />
+            <img src="/images/board/aaron.jpeg" alt="Aaron Xiong" width="400" height="400" class="w-full h-full object-cover rounded-[4px]" loading="lazy" decoding="async" />
           </div>
           <h3 class="text-lg sm:text-xl font-bold uppercase tracking-tight text-black font-display">
             Aaron Xiong
@@ -178,7 +165,7 @@
         <!-- Shaun Gupte -->
         <div class="flex flex-col items-center text-center w-[calc(50%-12px)] md:w-[calc(25%-24px)] max-w-[200px]">
           <div class="w-full aspect-square mb-4 rounded-[4px] overflow-hidden bg-neutral-100">
-            <img src="/images/board/shaun.jpeg" alt="Shaun Gupte" class="w-full h-full object-cover rounded-[4px]" loading="lazy" />
+            <img src="/images/board/shaun.jpeg" alt="Shaun Gupte" width="400" height="400" class="w-full h-full object-cover rounded-[4px]" loading="lazy" decoding="async" />
           </div>
           <h3 class="text-lg sm:text-xl font-bold uppercase tracking-tight text-black font-display">
             Shaun Gupte
@@ -191,7 +178,7 @@
         <!-- Dhruv Bahuguna -->
         <div class="flex flex-col items-center text-center w-[calc(50%-12px)] md:w-[calc(25%-24px)] max-w-[200px]">
           <div class="w-full aspect-square mb-4 rounded-[4px] overflow-hidden bg-neutral-100">
-            <img src="/images/board/dhruv.jpg" alt="Dhruv Bahuguna" class="w-full h-full object-cover rounded-[4px]" loading="lazy" />
+            <img src="/images/board/dhruv.jpg" alt="Dhruv Bahuguna" width="480" height="546" class="w-full h-full object-cover rounded-[4px]" loading="lazy" decoding="async" />
           </div>
           <h3 class="text-lg sm:text-xl font-bold uppercase tracking-tight text-black font-display">
             Dhruv Bahuguna
@@ -204,7 +191,7 @@
         <!-- Prof. Krisztián Flautner -->
         <div class="flex flex-col items-center text-center w-[calc(50%-12px)] md:w-[calc(25%-24px)] max-w-[200px]">
           <div class="w-full aspect-square mb-4 rounded-[4px] overflow-hidden bg-neutral-100">
-            <img src="/images/board/KFlautner_square2.webp" alt="Prof. Krisztián Flautner" class="w-full h-full object-cover rounded-[4px]" loading="lazy" />
+            <img src="/images/board/KFlautner_square2.webp" alt="Prof. Krisztián Flautner" width="480" height="480" class="w-full h-full object-cover rounded-[4px]" loading="lazy" decoding="async" />
           </div>
           <h3 class="text-lg sm:text-xl font-bold uppercase tracking-tight text-black font-display">
             Prof. Krisztián Flautner
@@ -228,7 +215,6 @@
     </footer>
   </main>
 
-  <script src="https://unpkg.com/lenis@1.1.2/dist/lenis.min.js"></script>
   <script src="/scripts/site.js" defer></script>
 </body>
 
